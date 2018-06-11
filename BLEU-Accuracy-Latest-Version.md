@@ -13,6 +13,7 @@ The values of BLEU accuracy changed with different epochs as follows:
 
 | Data | 12k epochs | 36k epochs | 120k epochs |
 | :---:|:---:|:---:|:---: |
-| Monument_300 | 75.2 | 76.8 | 29.5 |
+| Monument_300 | 75.2 | 76.8 | 77.0 |
 | Monument_600 | 79.8 | 80.0 | 80.0 |
+| DBNQA | 70.2 | 74.2 | 74.7 |
 

@@ -20,6 +20,7 @@ While most of the queries worked after making the above changes a few still had 
 | Data | 12k epochs | 36k epochs | 120k epochs |
 | :---:|:---:|:---:|:---: |
 | DBNQA | 72.4 | 75.2 | 75.7 |
+| Monument_300 | 76.7 | 76.8 | 76.8 |
 
 
 

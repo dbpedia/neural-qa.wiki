@@ -1,7 +1,7 @@
 Initially to the check the preciseness of the DBNQA dataset and to rectify the errors if any, We decoded all the templates in the dataset and checked them over the dbpedia endpoint [here](http://dbpedia.org/sparql).
 
 ### Results:
-Out of 899 thousand queries approximately 15k+ queries returned an error message and 8k+ queries had an empty result set.
+Out of 899 thousand queries 14697 queries returned an error message and 8395 queries had an empty result set.
 
 Out of the 15k queries which returned error most of the queries had an issue because of the short uri "**dbr:**" .
 To correct the error queries we used a regular expression to remove double spaces and replace the short URI to full URI.
